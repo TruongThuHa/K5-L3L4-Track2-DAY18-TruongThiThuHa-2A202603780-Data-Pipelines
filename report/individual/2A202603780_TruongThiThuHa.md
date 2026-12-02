@@ -4,7 +4,7 @@
 
 - Họ và tên: Trương Thị Thu Hà
 - MSSV: 2A202603780
-- Lớp: L3B
+- Lớp: K5 L3B, Track2
 - Repo bài nộp: https://github.com/TruongThuHa/K5-L3L4-Track2-DAY18-TruongThiThuHa-2A202603780-Data-Pipelines
 - Commit được nộp: `426aa21` (code `lab/src/template.py` + log `lab/results/`); báo cáo ở commit kế tiếp
 - Python, hệ điều hành và phiên bản dependency thực tế: Python 3.13.17, macOS 26.2, pytest 8.4.2 (pluggy 1.7.0)
